@@ -1,0 +1,123 @@
+body {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    perspective: 1000px;
+    background-image: url(https://imgs.search.brave.com/AjxUBcGGeswdGLRDX70VRSoEFl8lRhA-_ndpVSbd1as/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMzgv/NDM5LzQzNC9zbWFs/bC9tb3VudGFpbi1i/YWNrZ3JvdW5kLXdp/dGgtZm9nLWxhbmRz/Y2FwZS1jYXJ0b29u/LXNjZW5lLXZlY3Rv/ci5qcGc);
+    background-size: cover;
+    background-size: cover;
+}
+
+#calculator {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    padding: 120px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    gap: 10px;
+    margin:auto;
+}
+
+#input {
+    width: 100%;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+}
+
+.main {
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(4, 50px);
+    margin: 0;
+    
+    
+}
+
+
+
+.bottom3 {
+    text-align: center; 
+    display: grid;
+    grid-template-columns: 200px 200px;
+    grid-template-rows: 50px 50px;
+    
+
+}
+
+.bottom2 {
+    display: grid;
+    text-align: center;
+    grid-template-columns: 200px 100px 100px;
+    grid-template-rows: 50px 50px;
+
+}
+
+button {
+    margin: 5px;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    border: 0;
+    background-color: rgb(3, 36, 185);
+}
+
+.operator {
+    background-color: #001742;
+}
+.card-header {
+    font-size: 24px;
+    font-weight: bold;
+    display: grid;
+    text-align: center;
+    grid-template-columns: 390px;
+    grid-template-rows: 50px;
+    margin-top: -70px;
+}
+
+#clear {
+    background-color: rgb(185, 3, 3);
+}
+
+#equals {
+    background-color: rgb(3, 185, 3);
+}
+
+button {
+    margin: 5px;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    border: 0;
+    background-color: rgb(3, 36, 185);
+    cursor: pointer;
+    transition: all 0.1s ease;
+    box-shadow: 0 4px 0px rgba(0, 0, 0, 0.2);
+}
+
+
+button:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0px rgba(0, 0, 0, 0.2);
+}
+
+
+button:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0px rgba(0, 0, 0, 0.2);
+    filter: brightness(0.8);
+}

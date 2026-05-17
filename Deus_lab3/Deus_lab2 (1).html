@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- source inspiration:https://github.com/christinatruong/llc-html-css-valentines/blob/master/slides.html-->
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Diary</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+    <script>
+        for (let i = 0; i < 8; i++) {
+            document.write(`<span class="heart-falling" style="left:${Math.random() * 100}%; animation-delay:${Math.random() * 5}s">&#9829;</span>`);
+        }
+    </script>
+
+    <div class="diary-stack">
+        <div class="card card-3" onclick="focusCard(this)">
+            <h2>Feb 10, 2024</h2>
+            <p style="font-style: italic;">"i wanna icecream"</p>
+            <hr style="border: 0; border-top: 1px solid #ffeef1; margin: 20px 0;">
+            <p>mood: ballerina</p>
+        </div>
+
+        <div class="card card-2" onclick="focusCard(this)">
+            <h2>Feb 11, 2024</h2>
+            <p><strong>To: sir eloi, my dearest pookie</strong></p>
+            <p>"too my dearest pookie pie"</p>
+            <p>mwa</p>
+        </div>
+
+        <div class="card card-1 active" onclick="focusCard(this)">
+            <h1>My Diary</h1>
+            <p>Date:</p>
+            <input type="date">
+            <p>How are you feeling?</p>
+            <input type="text" placeholder="...">
+            <p>Entry</p>
+            <input type="text" placeholder="sir click mo jay other cards...">
+            <button type="submit">Submit Entry</button>
+        </div>
+    </div>
+
+    <script>
+        function focusCard(selectedCard) {
+
+            const allCards = document.querySelectorAll('.card');
+            allCards.forEach(card => card.classList.remove('active'));
+
+
+            selectedCard.classList.add('active');
+        }
+    </script>
+</body>
+
+</html>
